@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #eef4fb;
+    color: #1e293b;
+}
+
+.navbar {
+    background: #123665;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 25px;
+}
+
+.navbar span {
+    font-size: 14px;
+}
+
+/* HERO */
+.hero {
+    padding: 55px 7%;
+    background: linear-gradient(120deg, #dbeafe, #eff6ff);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #123665;
+    margin: 12px 0;
+}
+
+.hero p {
+    color: #526783;
+    font-size: 17px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.judul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.judul h2 {
+    color: #123665;
+    font-size: 27px;
+}
+
+/* TOMBOL */
+.tambah {
+    background: #16a36a;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.edit {
+    background: #2878e8;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.hapus {
+    background: #e43d48;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th {
+    background: #123665;
+    color: white;
+    padding: 16px 12px;
+}
+
+td {
+    padding: 14px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) {
+    background: #f0f6ff;
+}
+
+tr:hover {
+    background: #dbeafe;
+}
+
+.footer {
+    background: #123665;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .judul {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+}
